@@ -1,0 +1,6 @@
+{
+  "name": "Mira Dental Assistant",
+  "description": "Interactive training app for Foundations, Clinical Procedures, and Dental Toolkits with English/Arabic support, designed for dental assistants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
